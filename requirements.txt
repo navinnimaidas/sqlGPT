@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+groq
+mysql-connector-python
+python-dotenv
+aiohttp
+fastapi
+uvicorn
+pydantic
